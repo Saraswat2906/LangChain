@@ -1,0 +1,10 @@
+langchain
+ipykernel
+python-dotenv
+langchain_community
+pypdf
+bs4
+arxiv>=2.1.0,<4.0.0
+pymupdf
+wikipedia
+langchain-text-splitters
