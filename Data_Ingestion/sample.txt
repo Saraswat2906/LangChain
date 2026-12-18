@@ -1,0 +1,10 @@
+Earlier this month, the European Space Agency released Gaia Data Release 4 (DR4) from its Gaia space telescope, which conducted more than 10 years of Milky Way observations before scientific operations ended in January 2025. DR4 spans 1.5 trillion observations across roughly 2.8 billion celestial objects—totaling about 400 terabytes—drawing on 66 months of scanning compared with 14 months for Data Release 1 (DR1) in 2016. In the excerpt below, brighter regions mark areas of the sky Gaia surveyed most frequently. Each time Gaia crossed a celestial object, it recorded its position, brightness, and color. Rather than limiting most sources to time-averaged summaries as earlier releases did, DR4 provides individual transit data across those 66 months, allowing astronomers to trace how each object’s position, brightness, and color changed over time.
+
+A GIF comparing Gaia’s sky coverage in DR1 and DR4.
+
+Sanidhya Sharma; Source: Gaia Data Processing and Analysis Consortium, European Space Agency (scanning law for Gaia Data Releases 1 and 4)
+
+How It Works
+Every star—and our sun—moves through the Milky Way. Viewed from Earth, our solar system’s orbit around the galactic center, combined with each star’s own motion through space, produces an apparent shift across the sky that astronomers call proper motion. Because stars are so far away, that shift is generally harder to measure at greater distances.
+
+Graphics intern Sanidhya Sharma visualized star drift across the sky using data from the release. In the chart below, each stroke represents a local group of 500 neighboring celestial objects, running from their current positions to where their proper motion would carry them 50 years from now (with strokes scaled so small shifts are visible). Longer strokes indicate faster apparent drift across the sky.
