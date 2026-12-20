@@ -1,3 +1,10 @@
 *.csv
 __pycache__/
+langchain
 .ipynb_checkpoints/
+1.1-openai
+1.2-ollama
+3.2-DataIngestion
+3.3-Data Trnasformer
+4-Embeddings
+5-VectorStore
